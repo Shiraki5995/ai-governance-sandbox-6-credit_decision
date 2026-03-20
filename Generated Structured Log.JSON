@@ -1,0 +1,29 @@
+{
+  "Concept": {
+    "creditworthiness": "ability to meet payment obligations",
+    "risk_exposure": "potential financial loss"
+  },
+  "Intent": "Enable new business while controlling credit risk",
+  "Boundary": {
+    "max_credit_limit": 1000000,
+    "debt_ratio_threshold": 0.7,
+    "country_risk_policy": "medium allowed with conditions",
+    "compliance_requirements": [
+      "KYC",
+      "AML"
+    ]
+  },
+  "Rationale": [
+    "Revenue shows stable growth",
+    "Debt ratio (0.55) is below threshold (0.7)",
+    "No negative compliance signals",
+    "Limited payment history increases uncertainty"
+  ],
+  "Decision": {
+    "decision": "Conditional Approval",
+    "credit_limit": 500000,
+    "risk_level": "Medium"
+  },
+  "Human_Override": false,
+  "Reviewer": "Credit Officer"
+}

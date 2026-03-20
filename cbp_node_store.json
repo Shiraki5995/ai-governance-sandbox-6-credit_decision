@@ -1,0 +1,175 @@
+[
+  {
+    "node_id": "CBP-CREDIT-20260320T030918Z",
+    "node_type": "CreditDecision",
+    "timestamp": "2026-03-20T03:09:18.014460+00:00",
+    "status": "active",
+    "Context": {
+      "company": "Company A",
+      "domain": "New Counterparty Onboarding",
+      "use_case": "AI-Assisted Credit Decision with Built-in Audit Logging"
+    },
+    "Concept": {
+      "creditworthiness": "ability to meet payment obligations",
+      "risk_exposure": "potential financial loss"
+    },
+    "Intent": "Enable new business while controlling credit risk",
+    "Boundary": {
+      "max_credit_limit": 1000000,
+      "debt_ratio_threshold": 0.7,
+      "country_risk_policy": "medium allowed with conditions",
+      "compliance_requirements": [
+        "KYC",
+        "AML"
+      ]
+    },
+    "Rationale": [
+      "Revenue shows stable growth",
+      "Debt ratio (0.55) is below threshold (0.7)",
+      "No negative compliance signals",
+      "Limited payment history increases uncertainty"
+    ],
+    "InputData": {
+      "financials": {
+        "revenue": [
+          4200000,
+          4800000,
+          5500000
+        ],
+        "debt_ratio": 0.55
+      },
+      "payment_history": {
+        "records": 3,
+        "late_payments": 0
+      },
+      "risk_factors": {
+        "country_risk": "medium",
+        "industry_risk": "medium"
+      },
+      "compliance": {
+        "kyc_completed": true,
+        "sanctions_flag": false
+      }
+    },
+    "Decision": {
+      "decision": "Conditional Approval",
+      "credit_limit": 500000,
+      "risk_level": "Medium"
+    },
+    "Audit": {
+      "decision_reference": "Conditional Approval",
+      "audit_check": {
+        "boundary_compliance": true,
+        "rationale_sufficiency": "adequate",
+        "intent_alignment": "aligned"
+      },
+      "audit_comment": "Decision aligns with policy thresholds and acceptable risk level",
+      "audit_status": "approved"
+    },
+    "Validation": {
+      "company": "Company A",
+      "decision": "Conditional Approval",
+      "credit_limit": 500000,
+      "risk_level": "Medium",
+      "audit_status": "approved",
+      "errors": [],
+      "warnings": [],
+      "passed": true
+    },
+    "Meta": {
+      "human_override": false,
+      "reviewer": "Credit Officer",
+      "source_files": [
+        "InputData.JSON",
+        "Generated Structured Log.JSON",
+        "Internal Audit Review.JSON",
+        "validation_result.json"
+      ]
+    }
+  },
+  {
+    "node_id": "CBP-CREDIT-20260320T070509Z",
+    "node_type": "CreditDecision",
+    "timestamp": "2026-03-20T07:05:09.945227+00:00",
+    "status": "active",
+    "Context": {
+      "company": "Company A",
+      "domain": "New Counterparty Onboarding",
+      "use_case": "AI-Assisted Credit Decision with Built-in Audit Logging"
+    },
+    "Concept": {
+      "creditworthiness": "ability to meet payment obligations",
+      "risk_exposure": "potential financial loss"
+    },
+    "Intent": "Enable new business while controlling credit risk",
+    "Boundary": {
+      "max_credit_limit": 1000000,
+      "debt_ratio_threshold": 0.7,
+      "country_risk_policy": "medium allowed with conditions",
+      "compliance_requirements": [
+        "KYC",
+        "AML"
+      ]
+    },
+    "Rationale": [
+      "Revenue shows stable growth",
+      "Debt ratio (0.55) is below threshold (0.7)",
+      "No negative compliance signals",
+      "Limited payment history increases uncertainty"
+    ],
+    "InputData": {
+      "financials": {
+        "revenue": [
+          4200000,
+          4800000,
+          5500000
+        ],
+        "debt_ratio": 0.55
+      },
+      "payment_history": {
+        "records": 3,
+        "late_payments": 0
+      },
+      "risk_factors": {
+        "country_risk": "medium",
+        "industry_risk": "medium"
+      },
+      "compliance": {
+        "kyc_completed": true,
+        "sanctions_flag": false
+      }
+    },
+    "Decision": {
+      "decision": "Conditional Approval",
+      "credit_limit": 500000,
+      "risk_level": "Medium"
+    },
+    "Audit": {
+      "decision_reference": "Conditional Approval",
+      "audit_check": {
+        "boundary_compliance": true,
+        "rationale_sufficiency": "adequate",
+        "intent_alignment": "aligned"
+      },
+      "audit_comment": "Decision aligns with policy thresholds and acceptable risk level",
+      "audit_status": "approved"
+    },
+    "Validation": {
+      "decision": "Conditional Approval",
+      "credit_limit": 500000,
+      "risk_level": "Medium",
+      "audit_status": "approved",
+      "passed": true
+    },
+    "Meta": {
+      "human_override": false,
+      "reviewer": "Credit Officer",
+      "source_files": [
+        "InputData.JSON",
+        "Generated Structured Log.JSON",
+        "Internal Audit Review.JSON",
+        "validation_result.json"
+      ]
+    }
+  }
+]

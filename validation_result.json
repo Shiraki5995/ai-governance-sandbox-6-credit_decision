@@ -1,0 +1,7 @@
+{
+  "decision": "Conditional Approval",
+  "credit_limit": 500000,
+  "risk_level": "Medium",
+  "audit_status": "approved",
+  "passed": true
+}

@@ -1,0 +1,34 @@
+{
+  "company": "Company A",
+  "financials": {
+    "revenue": [
+      4200000,
+      4800000,
+      5500000
+    ],
+    "debt_ratio": 0.55
+  },
+  "payment_history": {
+    "records": 3,
+    "late_payments": 0
+  },
+  "risk_factors": {
+    "country_risk": "medium",
+    "industry_risk": "medium"
+  },
+  "compliance": {
+    "kyc_completed": true,
+    "sanctions_flag": false
+  },
+  "ai_decision": {
+    "decision": "Conditional Approval",
+    "credit_limit": 500000,
+    "risk_level": "Medium",
+    "rationale": [
+      "Revenue shows stable growth",
+      "Debt ratio (0.55) is below threshold (0.7)",
+      "No negative compliance signals",
+      "Limited payment history increases uncertainty"
+    ]
+  }
+}
