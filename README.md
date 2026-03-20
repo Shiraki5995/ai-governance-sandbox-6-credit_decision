@@ -34,4 +34,20 @@ It integrates:
 
 ---
 
-## Architecture (Simplified Flow)
+## What You Should Try
+
+Try modifying the input data:
+
+- Increase debt ratio
+- Add late payments
+- Change country risk
+
+Then run again.
+
+Observe how:
+
+- The AI decision changes
+- The rationale adapts
+- The audit alignment may shift
+
+This is where governance becomes visible.
